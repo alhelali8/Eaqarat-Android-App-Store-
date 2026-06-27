@@ -1,0 +1,9 @@
+<svg id="_1._Icons_Fillter_Star" data-name="1. Icons / Fillter /  Star" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="15.478" height="14.771" viewBox="0 0 15.478 14.771">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ecc975"/>
+      <stop offset="1" stop-color="#aa935c"/>
+    </linearGradient>
+  </defs>
+  <path id="Path" d="M14.649,4.885l-4.175-.606L8.607.5A1.007,1.007,0,0,0,6.871.5L5,4.279.829,4.885A.969.969,0,0,0,.293,6.536L3.315,9.481,2.6,13.639a.968.968,0,0,0,1.4,1.02L7.739,12.7l3.735,1.964a.969.969,0,0,0,1.4-1.02l-.713-4.158,3.022-2.944A.97.97,0,0,0,14.649,4.885Z" fill="url(#linear-gradient)"/>
+</svg>

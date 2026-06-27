@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17.964" height="17.964" viewBox="0 0 17.964 17.964">
+  <g id="Group_1705" data-name="Group 1705" transform="translate(-35.5 -444.005)">
+    <g id="password" transform="translate(35.5 444.005)">
+      <g id="Group_1206" data-name="Group 1206" transform="translate(0 0)">
+        <g id="Group_1205" data-name="Group 1205" transform="translate(0 0)">
+          <ellipse id="Ellipse_152" data-name="Ellipse 152" cx="0.735" cy="0.63" rx="0.735" ry="0.63" transform="translate(11.081 11.501)" fill="#5d5c5c"/>
+          <path id="Path_446" data-name="Path 446" d="M8.35,16.561H2.807a1.405,1.405,0,0,1-1.4-1.4V9.4A1.405,1.405,0,0,1,2.807,8h10.1a1.405,1.405,0,0,1,1.4,1.4v1.4a.7.7,0,1,0,1.4,0V9.4A2.81,2.81,0,0,0,12.912,6.6h-.843V4.122A4.171,4.171,0,0,0,7.858,0a4.171,4.171,0,0,0-4.21,4.121V6.6H2.807A2.81,2.81,0,0,0,0,9.4v5.754a2.81,2.81,0,0,0,2.807,2.807H8.35a.7.7,0,1,0,0-1.4ZM5.051,4.122A2.767,2.767,0,0,1,7.858,1.4a2.767,2.767,0,0,1,2.807,2.718V6.6H5.051Z" transform="translate(0 -0.001)" fill="#5d5c5c"/>
+          <path id="Path_447" data-name="Path 447" d="M271.482,322.13a.7.7,0,0,0-.979.162l-3.459,4.831a.4.4,0,0,1-.577.03l-2.235-2.181a.7.7,0,0,0-.98,1l2.239,2.185.006.006a1.809,1.809,0,0,0,1.245.5q.059,0,.119,0a1.809,1.809,0,0,0,1.286-.67l.024-.031,3.473-4.851A.7.7,0,0,0,271.482,322.13Z" transform="translate(-253.811 -310.702)" fill="#5d5c5c"/>
+          <ellipse id="Ellipse_153" data-name="Ellipse 153" cx="0.735" cy="0.63" rx="0.735" ry="0.63" transform="translate(8.562 11.501)" fill="#5d5c5c"/>
+          <ellipse id="Ellipse_154" data-name="Ellipse 154" cx="0.735" cy="0.63" rx="0.735" ry="0.63" transform="translate(3.103 11.501)" fill="#5d5c5c"/>
+          <ellipse id="Ellipse_155" data-name="Ellipse 155" cx="0.735" cy="0.63" rx="0.735" ry="0.63" transform="translate(5.832 11.501)" fill="#5d5c5c"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
